@@ -19,6 +19,28 @@
       renderGrandmaHelen(helenData);
     }
     wirePhotoModal();
+    alignHashTarget();
+  }
+
+  function alignHashTarget() {
+    const hash = window.location.hash;
+    if (!hash || hash.length < 2) return;
+    const target = document.getElementById(hash.slice(1));
+    if (!target) return;
+
+    let userScrolled = false;
+    const cancel = () => { userScrolled = true; };
+    window.addEventListener("wheel", cancel, { once: true, passive: true });
+    window.addEventListener("touchstart", cancel, { once: true, passive: true });
+
+    const scrollNow = () => {
+      if (!userScrolled) {
+        target.scrollIntoView({ behavior: "instant", block: "start" });
+      }
+    };
+    requestAnimationFrame(() => requestAnimationFrame(scrollNow));
+    window.addEventListener("load", () => setTimeout(scrollNow, 60), { once: true });
+    setTimeout(scrollNow, 350);
   }
 
   function renderHero(content) {
