@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Merry Christmas 2026 | For the Squaglia Family</title>
+  <meta name="description" content="Merry Christmas — with love from Amparo, featuring Grandma Helen’s digitized reel-to-reel recordings, family photos, Cast-Iron Pizza, and playlists." />
+  <meta property="og:title" content="Merry Christmas From Our Home to Yours | Squaglia Family" />
+  <meta property="og:image" content="assets/helen/art/full-session.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,50..100,400..800;1,9..144,50..100,400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle archival paper grain filter -->
+  <svg class="sr-only" aria-hidden="true">
+    <filter id="paper-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+    </filter>
+  </svg>
+  <div class="paper-texture" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="#top" class="brand">
+        <svg class="brand-star" viewBox="0 0 32 32" width="18" height="18" aria-hidden="true">
+          <path fill="currentColor" d="M16 1l2.8 10.2L29 14l-10.2 2.8L16 27l-2.8-10.2L3 14l10.2-2.8z"/>
+        </svg>
+        <span class="brand-text" id="nav-edition">Merry Christmas 2026</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#note">Holiday Note</a>
+        <a href="#grandma-helen" class="nav-featured">Grandma Helen</a>
+        <a href="#pizza">Cast Iron Pizza</a>
+        <a href="#music">Music</a>
+      </nav>
+    </div>
+    <nav class="mobile-jump-bar" aria-label="Quick section jump">
+      <a href="#note">Holiday Note</a>
+      <a href="#grandma-helen" class="nav-featured">Grandma Helen</a>
+      <a href="#pizza">Cast Iron Pizza</a>
+      <a href="#music">Music</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HOLIDAY CARD HEADER + POLAROIDS -->
+    <section class="hero-spruce-band">
+      <div class="container hero-top-row">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light" id="hero-kicker">Christmas 2026</p>
+          <h1 class="hero-title" id="hero-headline">Merry Christmas<br/>From Our Home to Yours</h1>
+          <p class="hero-subline" id="hero-subline">With love from Amparo</p>
+        </div>
+        <div class="hero-couple-art" id="hero-couple-art" aria-label="Painted portraits of Jesse and Amparo"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: AMPARO'S NOTE TO BOB -->
+    <section class="section section-letter" id="note">
+      <div class="container">
+        <article class="letter-card">
+          <div class="letter-header-row">
+            <p class="letter-greeting" id="note-greeting">Dad,</p>
+            <span class="badge-draft hidden" id="note-draft-badge">Draft</span>
+          </div>
+          <div class="letter-prose" id="note-paragraphs"></div>
+          <p class="letter-signoff" id="note-signoff"></p>
+          <p class="letter-ps" id="note-ps"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 2 (MAIN FEATURE): THE VOICE OF GRANDMA HELEN -->
+    <section class="section section-helen" id="grandma-helen">
+      <div class="container">
+        <div class="vault-head">
+          <div class="vault-head-copy">
+            <p class="eyebrow" id="helen-eyebrow">1980 Reel-to-Reel Recordings</p>
+            <h2 class="section-title" id="helen-title">The Voice of Grandma Helen</h2>
+            <p class="vault-subtitle" id="helen-subtitle"></p>
+          </div>
+          <div class="vault-head-actions">
+            <a id="helen-zip-download" href="assets/downloads/Grandma-Helen-Audio-Highlights.zip" download="Grandma-Helen-Audio-Highlights.zip" class="btn btn-outline btn-sm">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Download Clips (.zip)
+            </a>
+          </div>
+        </div>
+
+        <!-- Featured Pull Quote -->
+        <figure class="helen-pullquote hidden" id="helen-pullquote">
+          <blockquote id="helen-pullquote-text"></blockquote>
+          <figcaption id="helen-pullquote-cite"></figcaption>
+        </figure>
+
+        <!-- Grandma Helen Keepsake Photos -->
+        <div class="helen-photos-block hidden" id="helen-photos-block">
+          <div class="helen-photos-grid" id="helen-photos-grid"></div>
+        </div>
+
+        <!-- Custom Archival Listening Deck -->
+        <div class="listening-deck" id="listening-deck" aria-label="Grandma Helen audio player">
+          <audio id="helen-audio" preload="metadata"></audio>
+
+          <div class="deck-top">
+            <div class="deck-status-group">
+              <span class="deck-status-pill" id="deck-status-pill">
+                <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span id="deck-status-label">Ready to Listen</span>
+              </span>
+              <span class="deck-cat-pill" id="deck-cat-pill">At the Piano</span>
+            </div>
+            <a id="deck-download-btn" href="#" download class="deck-dl-link">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+              <span>Download MP3</span>
+            </a>
+          </div>
+
+          <div class="deck-main-row">
+            <div class="deck-art-frame">
+              <img id="deck-art-img" src="assets/helen/art/among-my-souvenirs.jpg" alt="Painted illustration for current recording" />
+            </div>
+            <div class="deck-track-info">
+              <h3 class="deck-title" id="deck-title">Among My Souvenirs</h3>
+              <p class="deck-desc" id="deck-desc"></p>
+            </div>
+          </div>
+
+          <div class="deck-progress-row">
+            <span class="deck-time" id="deck-current-time">0:00</span>
+            <input type="range" id="deck-scrubber" class="deck-scrubber" min="0" max="100" value="0" step="0.1" aria-label="Audio playback position" />
+            <span class="deck-time" id="deck-total-time">0:00</span>
+          </div>
+
+          <div class="deck-controls-row">
+            <div class="deck-transport">
+              <button type="button" class="deck-icon-btn" id="deck-prev-btn" aria-label="Previous recording" title="Previous">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+              </button>
+              <button type="button" class="deck-skip-btn" id="deck-back15-btn" aria-label="Rewind 15 seconds" title="Back 15s">−15s</button>
+              <button type="button" class="deck-play-btn" id="deck-play-btn" aria-label="Play" title="Play / Pause">
+                <svg id="deck-play-icon" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg id="deck-pause-icon" class="hidden" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              </button>
+              <button type="button" class="deck-skip-btn" id="deck-fwd15-btn" aria-label="Forward 15 seconds" title="Forward 15s">+15s</button>
+              <button type="button" class="deck-icon-btn" id="deck-next-btn" aria-label="Next recording" title="Next">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
+              </button>
+            </div>
+
+            <label class="deck-autoplay-toggle">
+              <input type="checkbox" id="deck-autoplay" checked />
+              <span>Play straight through</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Complete 47-Minute Recording Banner -->
+        <article class="full-tape-card" id="full-tape-card">
+          <div class="full-tape-art">
+            <img id="full-tape-art-img" src="assets/helen/art/full-session-thumb.jpg" alt="Painted cover for Grandma Helen's Complete 1980 Recording" />
+          </div>
+          <div class="full-tape-copy">
+            <div class="full-tape-meta">
+              <h3 id="full-tape-title">The Complete 1980 Recording</h3>
+              <span class="tape-dur-pill" id="full-tape-duration">47:17</span>
+            </div>
+            <p id="full-tape-desc"></p>
+          </div>
+          <div class="full-tape-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="full-tape-play-btn">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <span>Listen to Full Tape</span>
+            </button>
+            <a id="full-tape-download-btn" href="assets/audio/grandma-helen-full-session.mp3" download="Grandma-Helen-Full-Session.mp3" class="btn btn-outline btn-sm">
+              Download Full MP3 (43 MB)
+            </a>
+          </div>
+        </article>
+
+        <!-- Easy iPad, Sonos & iTunes Listening Guide for Bob -->
+        <details class="listen-guide" id="listen-guide">
+          <summary>
+            <span class="listen-guide-summary-left">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="2" width="16" height="20" rx="2"/>
+                <circle cx="12" cy="14" r="4"/>
+                <line x1="12" y1="6" x2="12.01" y2="6"/>
+              </svg>
+              <span>How to Play on iPad, Living Room Speakers (Sonos) &amp; iTunes</span>
+            </span>
+            <span class="listen-guide-chevron" aria-hidden="true">▾</span>
+          </summary>
+          <div class="listen-guide-grid">
+            <div class="guide-step-card">
+              <h4>1. Play on Sonos from iPad (AirPlay)</h4>
+              <ol>
+                <li>Tap <strong>Play</strong> on any recording on this page.</li>
+                <li>Swipe down from the <strong>top-right corner</strong> of your iPad to open Control Center.</li>
+                <li>Tap the <strong>AirPlay</strong> icon in the audio box and pick your <strong>Sonos</strong> room.</li>
+              </ol>
+            </div>
+            <div class="guide-step-card">
+              <h4>2. Save to Apple Podcasts on iPad</h4>
+              <p>Add the 3 songs, 9 stories, and the full 47-minute tape to the Podcasts app on your iPad:</p>
+              <div class="guide-actions">
+                <a id="podcast-open-btn" href="podcast://jw-uxpnw.github.io/squaglia-holiday-2026/podcast.xml" class="btn btn-secondary btn-sm">Open in Apple Podcasts</a>
+                <button type="button" id="podcast-copy-btn" class="btn btn-outline btn-sm">Copy Feed Link</button>
+              </div>
+            </div>
+            <div class="guide-step-card">
+              <h4>3. Add to iTunes / Apple Music (or Spotify)</h4>
+              <p>Every MP3 already has titles, track numbers, and cover art built in.</p>
+              <ul>
+                <li><strong>iTunes / Apple Music:</strong> Unzip the download and drag the files into iTunes or Music. They show up as <em>The Voice of Grandma Helen (1980)</em> and sync to iPad and Sonos.</li>
+                <li><strong>Spotify:</strong> Turn on <em>Local Files</em> in Settings and point it to the downloaded folder.</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <!-- Curated Highlights Track List -->
+        <div class="tracks-block">
+          <div class="tracks-controls">
+            <h3 class="subsection-title">Songs &amp; Stories (<span id="tracks-count">12</span>)</h3>
+            <div class="vault-cats" id="helen-cats" role="tablist" aria-label="Recording categories"></div>
+          </div>
+          <div class="tracks-grid" id="helen-tracks-grid"></div>
+        </div>
+
+        <!-- Amparo's 2004 Written Tribute -->
+        <article class="tribute-card hidden" id="helen-tribute-card">
+          <p class="eyebrow" id="tribute-eyebrow">August 2004</p>
+          <h3 class="tribute-title" id="tribute-title"></h3>
+          <p class="tribute-epigraph hidden" id="tribute-epigraph"></p>
+          <div class="letter-prose" id="tribute-paragraphs"></div>
+          <p class="letter-signoff" id="tribute-signoff"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3 (EXTRA): CAST IRON PIZZA -->
+    <section class="section section-pizza" id="pizza">
+      <div class="container">
+        <p class="eyebrow">A Little Extra</p>
+        <h2 class="section-title section-title-spaced" id="pizza-name">Jesse’s Famous Cast-Iron Pizza</h2>
+
+        <div class="pizza-spread">
+          <div class="pizza-video-col">
+            <div class="media-box media-box-portrait" id="pizza-video-mount"></div>
+            <div class="media-actions" id="pizza-video-actions"></div>
+          </div>
+
+          <aside class="recipe-card" id="recipe-card">
+            <div class="recipe-tabs" id="recipe-tabs" role="tablist" aria-label="Pizza recipes"></div>
+            <div class="recipe-card-header">
+              <h3 class="recipe-card-title" id="recipe-title">Sausage &amp; Pepperoni</h3>
+              <div class="recipe-stats" id="recipe-stats"></div>
+            </div>
+            <div class="recipe-cols">
+              <div>
+                <h4 class="recipe-subhead">Ingredients</h4>
+                <ul class="ingredient-list" id="recipe-ingredients"></ul>
+              </div>
+              <div>
+                <h4 class="recipe-subhead">Directions</h4>
+                <ol class="steps-list" id="recipe-steps"></ol>
+              </div>
+            </div>
+            <div class="recipe-footer">
+              <p class="recipe-footnote" id="recipe-footnote"></p>
+              <a id="recipe-pdf-download" href="assets/downloads/Jesses-Famous-Cast-Iron-Pizza-Recipes.pdf" download="Jesses-Famous-Cast-Iron-Pizza-Recipes.pdf" class="btn btn-outline btn-sm">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+                Printable Recipe Cards (PDF)
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 (EXTRA): MUSIC -->
+    <section class="section section-music" id="music">
+      <div class="container">
+        <p class="eyebrow">Playlists</p>
+        <h2 class="section-title section-title-spaced">Music</h2>
+        <div class="playlists-grid" id="playlists-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="colophon">
+    <div class="container colophon-inner">
+      <p class="colophon-title" id="footer-title">Merry Christmas 2026</p>
+      <div class="colophon-links">
+        <a href="assets/downloads/Grandma-Helen-Audio-Highlights.zip" download>Grandma Helen Clips (.zip)</a>
+        <a href="assets/audio/grandma-helen-full-session.mp3" download="Grandma-Helen-Full-Session.mp3">Full 47-Min Tape (MP3)</a>
+        <a href="assets/downloads/Jesses-Famous-Cast-Iron-Pizza-Recipes.pdf" download>Pizza Recipes (PDF)</a>
+        <a href="#top">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PHOTO LIGHTBOX MODAL (for Grandma Helen photos) -->
+  <div class="modal-backdrop hidden" id="photo-modal" role="dialog" aria-modal="true" aria-labelledby="photo-modal-title">
+    <div class="modal-shell photo-modal-shell">
+      <button class="modal-close" id="photo-modal-close" aria-label="Close photo">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" id="photo-modal-title">Grandma Helen</h3>
+          <p class="photo-modal-caption" id="photo-modal-caption"></p>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="photo-modal-prev">← Prev</button>
+          <button type="button" class="btn btn-outline btn-sm" id="photo-modal-next">Next →</button>
+          <a class="btn btn-secondary btn-sm" id="photo-modal-download" href="#" download>Download</a>
+        </div>
+      </div>
+      <div class="photo-modal-stage">
+        <img id="photo-modal-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

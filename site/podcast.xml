@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>The Voice of Grandma Helen (1980)</title>
+    <link>https://jw-uxpnw.github.io/squaglia-holiday-2026/</link>
+    <language>en-us</language>
+    <description>Three songs at the piano and nine stories from your reel-to-reel tape.</description>
+    <itunes:author>Grandma Helen · Squaglia Family Keepsake</itunes:author>
+    <itunes:summary>Three songs at the piano and nine stories from your reel-to-reel tape.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/full-session.jpg" />
+    <image>
+      <url>https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/full-session.jpg</url>
+      <title>The Voice of Grandma Helen (1980)</title>
+      <link>https://jw-uxpnw.github.io/squaglia-holiday-2026/</link>
+    </image>
+    <item>
+      <title>The Complete 1980 Recording</title>
+      <description>The full 47-minute tape of Grandma Helen and Bob talking, laughing, and playing piano, with the kids in the background.</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-full-session</guid>
+      <pubDate>Thu, 25 Dec 2025 16:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/grandma-helen-full-session.mp3" length="45570391" type="audio/mpeg" />
+      <itunes:duration>47:17</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/full-session.jpg" />
+    </item>
+    <item>
+      <title>Among My Souvenirs</title>
+      <description>Grandma Helen playing piano and singing. “Isn’t that beautiful though? It really is a beautiful song.”</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-among-my-souvenirs</guid>
+      <pubDate>Thu, 25 Dec 2025 15:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/among-my-souvenirs.mp3" length="1593881" type="audio/mpeg" />
+      <itunes:duration>1:31</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/among-my-souvenirs.jpg" />
+    </item>
+    <item>
+      <title>Let Me Call You Sweetheart</title>
+      <description>“Oh, this one’s pretty.” Grandma Helen at the piano with Bob singing along.</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-let-me-call-you-sweetheart</guid>
+      <pubDate>Thu, 25 Dec 2025 14:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/let-me-call-you-sweetheart.mp3" length="831795" type="audio/mpeg" />
+      <itunes:duration>0:43</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/let-me-call-you-sweetheart.jpg" />
+    </item>
+    <item>
+      <title>Sweet Hawaii (Piano)</title>
+      <description>Grandma Helen playing a Hawaiian melody solo on the piano.</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-sweet-hawaii</guid>
+      <pubDate>Thu, 25 Dec 2025 13:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/sweet-hawaii.mp3" length="643751" type="audio/mpeg" />
+      <itunes:duration>0:31</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/among-my-souvenirs.jpg" />
+    </item>
+    <item>
+      <title>“You’re Nuts, Kid” (Making the Tape)</title>
+      <description>“You’re not taping my awful piano music!” Bob talks her into sitting down at the keys anyway.</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-youre-nuts-kid</guid>
+      <pubDate>Thu, 25 Dec 2025 12:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/youre-nuts-kid.mp3" length="800288" type="audio/mpeg" />
+      <itunes:duration>0:42</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/full-session.jpg" />
+    </item>
+    <item>
+      <title>Pearl Harbor, San Francisco &amp; Monte Rio</title>
+      <description>Hearing the Pearl Harbor news while feeding baby Bob, waitressing at the piers, singing lessons on Pine Street, late-night meatballs at New Joe’s, the 1939 World’s Fair, and Monte Rio.</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-up-to-monte-rio</guid>
+      <pubDate>Thu, 25 Dec 2025 11:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/up-to-monte-rio.mp3" length="6756209" type="audio/mpeg" />
+      <itunes:duration>6:54</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/singing-in-frisco.jpg" />
+    </item>
+    <item>
+      <title>Singing the Northern California Circuit</title>
+      <description>Singing in Marysville, Oroville, Chico, Redding, Red Bluff, and Dunsmuir with a “pretend countess” running the tour.</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-northern-california-circuit</guid>
+      <pubDate>Thu, 25 Dec 2025 10:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/northern-california-circuit.mp3" length="853326" type="audio/mpeg" />
+      <itunes:duration>0:45</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/singing-in-frisco.jpg" />
+    </item>
+    <item>
+      <title>Singing in San Francisco &amp; Harry Owens</title>
+      <description>Singing “Sweet Leilani” onstage with Harry Owens’ orchestra, headlining the States Restaurant on Market Street, walking home at 2 AM, and the Columbus Hotel.</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-singing-in-frisco</guid>
+      <pubDate>Thu, 25 Dec 2025 09:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/singing-in-frisco.mp3" length="2812166" type="audio/mpeg" />
+      <itunes:duration>2:47</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/singing-in-frisco.jpg" />
+    </item>
+    <item>
+      <title>Up to the Russian River &amp; 1945 Mexico Trip</title>
+      <description>Remembering the baby she lost, WWII gas rationing, running the Pink Elephant selling nickel hamburgers, driving to Mexico in 1945, and saving two toy soldiers and a horse for Bob.</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-up-to-the-russian-river</guid>
+      <pubDate>Thu, 25 Dec 2025 08:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/up-to-the-russian-river.mp3" length="4351903" type="audio/mpeg" />
+      <itunes:duration>4:22</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/up-to-the-russian-river.jpg" />
+    </item>
+    <item>
+      <title>Fernando Lamas in Palm Springs</title>
+      <description>Fernando Lamas walks into the Palm Springs gift shop. “Hi, blondie!”</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-fernando-lamas</guid>
+      <pubDate>Thu, 25 Dec 2025 07:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/fernando-lamas-palm-springs.mp3" length="651666" type="audio/mpeg" />
+      <itunes:duration>0:31</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/fernando-lamas.jpg" />
+    </item>
+    <item>
+      <title>“All Men Love to Be Babied”</title>
+      <description>Grandma Helen’s take on men and mothers: “By God, I oughta know, I’ve had enough of ’em!”</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-all-men-love-to-be-babied</guid>
+      <pubDate>Thu, 25 Dec 2025 06:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/all-men-love-to-be-babied.mp3" length="841715" type="audio/mpeg" />
+      <itunes:duration>0:44</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/all-men-love-to-be-babied.jpg" />
+    </item>
+    <item>
+      <title>“He Was an Angel”</title>
+      <description>Remembering Bob’s father: “When I got a good man, oh boy!”</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-he-was-an-angel</guid>
+      <pubDate>Thu, 25 Dec 2025 05:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/he-was-an-angel.mp3" length="298598" type="audio/mpeg" />
+      <itunes:duration>0:11</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/he-was-an-angel.jpg" />
+    </item>
+    <item>
+      <title>“Put the Powder On &amp; Fix Up”</title>
+      <description>“You should see my face! Now I’m going in here to wash and clean up, put the powder on, and fix up!”</description>
+      <guid isPermaLink="false">squaglia-grandma-helen-put-the-powder-on</guid>
+      <pubDate>Thu, 25 Dec 2025 04:00:00 GMT</pubDate>
+      <enclosure url="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/audio/put-the-powder-on.mp3" length="289054" type="audio/mpeg" />
+      <itunes:duration>0:10</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:image href="https://jw-uxpnw.github.io/squaglia-holiday-2026/assets/helen/art/put-the-powder-on.jpg" />
+    </item>
+  </channel>
+</rss>
