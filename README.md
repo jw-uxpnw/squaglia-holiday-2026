@@ -2,7 +2,8 @@
 
 Permanent family holiday keepsake webpage for the Squaglia family (featuring Amparo’s note, Jesse’s Cast-Iron Pizza video & recipes, curated playlists, and the Grandma Helen audio archive), plus a print-ready US Letter QR card.
 
-**Planned live site:** https://jw-uxpnw.github.io/squaglia-holiday-2026/
+**Live site:** https://jw-uxpnw.github.io/squaglia-holiday-2026/
+**Printable QR Card PDF:** https://jw-uxpnw.github.io/squaglia-holiday-2026/Squaglia-Holiday-Card-2026-Letter.pdf
 
 ## Repository Structure
 
@@ -30,7 +31,10 @@ squaglia-holiday-2026/
 
 ## Making Updates
 
-- **Update note, photos, or tracks:** Edit [`site/content.json`](site/content.json) and push to `main`.
+- **Update note, photos, or tracks:** Edit [`site/content.json`](site/content.json), commit to `main`, and publish `site/` to `gh-pages`:
+  ```bash
+  git push origin main && git subtree push --prefix site origin gh-pages
+  ```
 - **Rebuild the US Letter print card:**
   ```bash
   /Users/jw/.gemini/antigravity/scratch/holiday-2026/.venv/bin/python scripts/build_card.py

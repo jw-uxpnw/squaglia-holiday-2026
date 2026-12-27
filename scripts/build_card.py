@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """
-Generates a print-ready US Letter (8.5 x 11 in) Squaglia Family Holiday Card PDF:
-  - Spruce header with "Merry Christmas / From Our Home to Yours / With love from Jesse & Amparo"
-    and the framed pair of Jesse & Amparo's painted portraits
-  - Generous, left-aligned Holiday Letter from Amparo & Jesse
-  - Clean static vector SVG QR code & readable permanent URL footer
+Generates print-ready US Letter (8.5 x 11 in) Squaglia Family Holiday Card PDFs:
+  - Default: generates Bob's main card from site/content.json
+  - With --variants print/cards.json: generates every recipient variant defined in cards.json
 """
 import argparse, base64, json, os, subprocess, sys
 import qrcode
@@ -35,30 +33,17 @@ def make_qr_svg(url):
     return svg_bytes
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--url", default="", help="Override permanent URL encoded in the QR code")
-    parser.add_argument("--out", default="print/squaglia-holiday-card-2026-letter.pdf", help="Output PDF path")
-    args = parser.parse_args()
-
-    with open("site/content.json") as f:
-        content = json.load(f)
-
-    url = args.url.strip() or content["meta"]["siteUrl"]
+def render_card(card, url, jesse_uri, amparo_uri, pdf_path, html_path, png_path):
     display_url = url.replace("https://", "").replace("http://", "").rstrip("/")
     qr_svg = make_qr_svg(url)
 
-    portraits = {p["id"]: p for p in content["hero"].get("portraits", [])}
-    jesse_uri = img_to_data_uri(os.path.join("site", portraits["jesse"]["web"]))
-    amparo_uri = img_to_data_uri(os.path.join("site", portraits["amparo"]["web"]))
-
-    note_greeting = content["hero"].get("noteGreeting", "Merry Christmas!")
-    note_paras = "\n".join(f"<p>{p}</p>" for p in content["hero"]["noteParagraphs"])
-    note_signoff = content["hero"].get("noteSignoff", "Love you so much, Dad!\nAmparo").replace("\n", "<br/>")
-    note_ps = content["hero"].get("notePS", "")
-    hero_kicker = content["hero"].get("kicker", "Christmas 2026 · Squaglia Family")
-    hero_headline = content["hero"].get("headline", "Merry Christmas\nFrom Our Home to Yours").replace("\n", "<br/>")
-    hero_subline = content["hero"].get("subline", "With love from Amparo")
+    note_greeting = card.get("greeting", "Merry Christmas!")
+    note_paras = "\n".join(f"<p>{p}</p>" for p in card["paragraphs"])
+    note_signoff = card.get("signoff", "Love you all,\nAmparo & Jesse").replace("\n", "<br/>")
+    note_ps = card.get("ps", "")
+    hero_kicker = card.get("kicker", "Christmas 2026 · Squaglia Family")
+    hero_headline = card.get("headline", "Merry Christmas\nFrom Our Home to Yours").replace("\n", "<br/>")
+    hero_subline = card.get("subline", "With love from Jesse & Amparo")
 
     html = f"""<!doctype html>
 <html lang="en">
@@ -172,7 +157,7 @@ def main():
       text-align: left;
     }}
     .letter-greeting {{
-      margin: 0 0 9pt;
+      margin: 0 0 10pt;
       font-family: "Fraunces", Georgia, serif;
       font-style: italic;
       font-size: 14.5pt;
@@ -180,14 +165,14 @@ def main():
       color: #b82a24;
     }}
     .letter-section p {{
-      margin: 0 0 10pt;
+      margin: 0 0 11pt;
       font-family: "Newsreader", Georgia, serif;
-      font-size: 11.4pt;
-      line-height: 1.48;
+      font-size: 11.6pt;
+      line-height: 1.5;
       color: #241d19;
     }}
     .letter-signoff {{
-      margin-top: 3pt;
+      margin-top: 4pt;
       font-family: "Fraunces", Georgia, serif;
       font-style: italic;
       font-size: 14pt;
@@ -304,10 +289,8 @@ def main():
 </html>
 """
 
-    os.makedirs("print", exist_ok=True)
-    os.makedirs("work", exist_ok=True)
-    html_path = os.path.abspath("print/squaglia-holiday-card-2026-letter.html")
-    pdf_path = os.path.abspath(args.out)
+    os.makedirs(os.path.dirname(pdf_path), exist_ok=True)
+    os.makedirs(os.path.dirname(png_path), exist_ok=True)
     with open(html_path, "w") as f:
         f.write(html)
 
@@ -325,7 +308,6 @@ def main():
         print("CHROME PDF ERR:", r.stderr)
         sys.exit(1)
 
-    png_path = os.path.abspath("work/card_preview.png")
     cmd_png = [
         CHROME,
         "--headless=new",
@@ -340,6 +322,52 @@ def main():
 
     kb = os.path.getsize(pdf_path) / 1024
     print(f"Generated US Letter PDF: {pdf_path} ({kb:.0f} KB) | QR -> {url}")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--url", default="", help="Override permanent URL encoded in the QR code")
+    parser.add_argument("--out", default="print/squaglia-holiday-card-2026-letter.pdf", help="Output PDF path")
+    parser.add_argument("--variants", default="", help="Path to JSON file of card variants to render")
+    args = parser.parse_args()
+
+    with open("site/content.json") as f:
+        content = json.load(f)
+
+    url = args.url.strip() or content["meta"]["siteUrl"]
+    portraits = {p["id"]: p for p in content["hero"].get("portraits", [])}
+    jesse_uri = img_to_data_uri(os.path.join("site", portraits["jesse"]["web"]))
+    amparo_uri = img_to_data_uri(os.path.join("site", portraits["amparo"]["web"]))
+
+    if args.variants:
+        with open(args.variants) as f:
+            variants = json.load(f)
+        for v in variants:
+            cid = v["id"]
+            pdf_path = os.path.abspath(os.path.join("print", v["filename"]))
+            html_path = os.path.abspath(os.path.join("print", f"{cid}.html"))
+            png_path = os.path.abspath(os.path.join("work", f"card_{cid}_preview.png"))
+            render_card(v, url, jesse_uri, amparo_uri, pdf_path, html_path, png_path)
+    else:
+        hero = content["hero"]
+        card = {
+            "kicker": hero.get("kicker", "Christmas 2026 · Squaglia Family"),
+            "headline": hero.get("headline", "Merry Christmas\nFrom Our Home to Yours"),
+            "subline": hero.get("subline", "With love from Amparo"),
+            "greeting": hero.get("noteGreeting", "Dad,"),
+            "paragraphs": hero["noteParagraphs"],
+            "signoff": hero.get("noteSignoff", "Love you so much, Dad!\nAmparo"),
+            "ps": hero.get("notePS", ""),
+        }
+        render_card(
+            card,
+            url,
+            jesse_uri,
+            amparo_uri,
+            os.path.abspath(args.out),
+            os.path.abspath("print/squaglia-holiday-card-2026-letter.html"),
+            os.path.abspath("work/card_preview.png"),
+        )
 
 
 if __name__ == "__main__":
