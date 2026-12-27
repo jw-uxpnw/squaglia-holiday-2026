@@ -1,0 +1,673 @@
+{
+  "meta": {
+    "siteTitle": "Merry Christmas 2026 | For the Squaglia Family",
+    "year": "2026",
+    "edition": "Merry Christmas 2026",
+    "from": "Amparo",
+    "siteUrl": "https://jw-uxpnw.github.io/squaglia-holiday-2026/"
+  },
+  "hero": {
+    "kicker": "Christmas 2026 \u00b7 Squaglia Family",
+    "headline": "Merry Christmas\nFrom Our Home to Yours",
+    "subline": "With love from Amparo",
+    "portraits": [
+      {
+        "id": "jesse",
+        "name": "Jesse",
+        "thumb": "assets/photos/jesse-thumb.jpg",
+        "web": "assets/photos/jesse-web.jpg"
+      },
+      {
+        "id": "amparo",
+        "name": "Amparo",
+        "thumb": "assets/photos/amparo-thumb.jpg",
+        "web": "assets/photos/amparo-web.jpg"
+      }
+    ],
+    "noteGreeting": "Dad,",
+    "noteIsPlaceholder": false,
+    "noteParagraphs": [
+      "One of your wishes for Christmas was to get some of your reel-to-reel recordings digitized. Here is 47 minutes of Grandma, digitized and organized into folders for easy listening. She played three songs and told nine different stories. You can even hear us kids playing in the background. So much good stuff!",
+      "We\u2019ve also gathered some old photos and a few other memories of Grandma to go along with the recordings. Hopefully, this is something we can continue to add to over time.",
+      "Good on you, Bobby, for having the foresight to record her, knowing how much it would mean to hear her voice later in life, not only for you but for all of us who loved her.",
+      "You are not the easiest person to pick out a Christmas gift for, so I really hope this makes you happy."
+    ],
+    "noteSignoff": "Love you so much, Dad!\nAmparo",
+    "notePS": ""
+  },
+  "pizza": {
+    "name": "Jesse\u2019s Famous Cast-Iron Pizza",
+    "isPlaceholder": false,
+    "recipePdfUrl": "assets/downloads/Jesses-Famous-Cast-Iron-Pizza-Recipes.pdf",
+    "video": {
+      "streamUrl": "assets/video/jesses-cast-iron-pizza.mp4",
+      "downloadUrl": "assets/video/jesses-cast-iron-pizza.mp4",
+      "downloadFilename": "Jesses-Famous-Cast-Iron-Pizza.mp4",
+      "posterUrl": "assets/video/jesses-cast-iron-pizza-poster.jpg",
+      "portrait": true
+    },
+    "recipes": [
+      {
+        "id": "sausage-pepperoni",
+        "title": "Sausage & Pepperoni",
+        "accent": "cranberry",
+        "stats": [
+          "1 Pizza",
+          "415\u00b0F",
+          "Super Convection",
+          "12 Min"
+        ],
+        "ingredients": [
+          "8 oz prepared pizza dough",
+          "Flour, for dusting",
+          "1 to 2 tsp Graza Sizzle extra virgin olive oil",
+          "1/4 cup Rao\u2019s Homemade Marinara",
+          "1 cup shredded cheese blend",
+          "1/2 cup cooked, crumbled Italian sausage",
+          "1/3 cup pepperoni, sliced into thin strips"
+        ],
+        "steps": [
+          "Preheat oven to 415\u00b0F on convection Bake with an empty cast-iron skillet inside.",
+          "Cook and crumble the sausage. Lightly flour a board; gently stretch dough by hand to fit the skillet.",
+          "Use oven mitts to move the hot skillet to the stovetop. Add oil and swirl to coat. Carefully lay in the dough.",
+          "Start the crust on the stovetop over gentle heat while you assemble. Spread a thin layer of sauce, then sprinkle on most of the cheese.",
+          "Scatter the sausage and pepperoni over the cheese. Finish with a little more cheese.",
+          "Transfer to the oven and bake about 12 minutes, until the crust is crisp and the cheese is melted and browned. Lift onto a board, slice and enjoy."
+        ],
+        "footnote": "Ingredient amounts are approximate; adjust to taste."
+      },
+      {
+        "id": "sausage-pepperoncini",
+        "title": "Sausage, Pepperoncini & Red Onion",
+        "accent": "spruce",
+        "stats": [
+          "1 Pizza",
+          "415\u00b0F",
+          "Super Convection",
+          "11 Min"
+        ],
+        "ingredients": [
+          "8 oz prepared pizza dough",
+          "Flour, for dusting",
+          "1 to 2 tsp Graza Sizzle extra virgin olive oil",
+          "1/4 cup Rao\u2019s Homemade Marinara",
+          "1 cup shredded cheese blend",
+          "1/2 cup cooked, crumbled Italian sausage",
+          "1/4 to 1/3 cup Mezzetta Sliced Golden Greek Peperoncini, drained",
+          "1/4 cup diced red onion"
+        ],
+        "steps": [
+          "Preheat oven to 415\u00b0F on convection Bake with an empty cast-iron skillet inside.",
+          "Cook and crumble the sausage. Lightly flour a board; gently stretch dough by hand to fit the skillet.",
+          "Use oven mitts to move the hot skillet to the stovetop. Add oil and swirl to coat. Carefully lay in the dough.",
+          "Start the crust on the stovetop over gentle heat while you assemble. Spread a thin layer of sauce, then sprinkle on most of the cheese.",
+          "Scatter the sausage, chopped pepperoncini and red onion over the cheese. Finish with a little more cheese.",
+          "Transfer to the oven and bake about 11 minutes, until the crust is crisp and the cheese is melted and browned. Lift onto a board, slice and enjoy."
+        ],
+        "footnote": "Ingredient amounts are approximate; adjust to taste."
+      }
+    ]
+  },
+  "playlists": [
+    {
+      "id": "holiday-mix",
+      "title": "Holiday Mix",
+      "description": "Seasonal songs from Amparo.",
+      "spotifyUrl": "https://open.spotify.com/playlist/3keSdfuAWGVrwxa7tYdYE1",
+      "appleMusicUrl": "",
+      "youtubeMusicUrl": "",
+      "universalUrl": "https://www.tunemymusic.com/transfer/spotify-to-apple-music",
+      "tracks": [
+        {
+          "title": "2000 Miles - 2007 Remaster",
+          "artist": "Pretenders"
+        },
+        {
+          "title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+          "artist": "John Williams"
+        },
+        {
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "title": "Let It Snow! Let It Snow! Let It Snow! - 78rpm Version",
+          "artist": "Frank Sinatra"
+        },
+        {
+          "title": "Frosty The Snowman",
+          "artist": "Ella Fitzgerald"
+        },
+        {
+          "title": "Happy Xmas (War Is Over)",
+          "artist": "John Lennon, Yoko Ono, The Plastic Ono Band, The Harlem Community Choir"
+        },
+        {
+          "title": "Silver Bells",
+          "artist": "Stevie Wonder"
+        },
+        {
+          "title": "Christmas (Baby Please Come Home)",
+          "artist": "Darlene Love"
+        },
+        {
+          "title": "Someday At Christmas",
+          "artist": "Stevie Wonder"
+        },
+        {
+          "title": "You're A Mean One, Mr. Grinch",
+          "artist": "Thurl Ravenscroft"
+        },
+        {
+          "title": "Thank God It's Christmas - 2011 Remaster",
+          "artist": "Queen"
+        },
+        {
+          "title": "Sleigh Ride",
+          "artist": "Ella Fitzgerald"
+        },
+        {
+          "title": "Caroling, Caroling",
+          "artist": "Nat King Cole"
+        },
+        {
+          "title": "Winter Wonderland - Single Version",
+          "artist": "Louis Armstrong, Gordon Jenkins & His Orchestra"
+        },
+        {
+          "title": "Have Yourself A Merry Little Christmas",
+          "artist": "Ella Fitzgerald"
+        },
+        {
+          "title": "Wonderful Christmastime - Remastered 2011 / Edited Version",
+          "artist": "Paul McCartney"
+        },
+        {
+          "title": "The Little Drummer Boy",
+          "artist": "Harry Simeone Chorale"
+        },
+        {
+          "title": "Baby, It's Cold Outside",
+          "artist": "Zooey Deschanel, Leon Redbone"
+        },
+        {
+          "title": "Pennies From Heaven",
+          "artist": "Louis Prima, Sam Butera & The Witnesses"
+        },
+        {
+          "title": "\u00bfD\u00f3nde Est\u00e1 Santa Claus?",
+          "artist": "Augie Rios"
+        },
+        {
+          "title": "Santa Baby",
+          "artist": "Eartha Kitt"
+        },
+        {
+          "title": "Christmas Time Is Here - Vocal",
+          "artist": "Vince Guaraldi Trio"
+        },
+        {
+          "title": "Here Comes Santa Claus (Right Down Santa Claus Lane) - 1947 Version",
+          "artist": "Gene Autry"
+        },
+        {
+          "title": "Dominick the Donkey (The Italian Christmas Donkey)",
+          "artist": "Lou Monte"
+        },
+        {
+          "title": "Gabriel's Message",
+          "artist": "Sting"
+        },
+        {
+          "title": "The Coventry Carol",
+          "artist": "Alison Moyet"
+        },
+        {
+          "title": "2000 Miles",
+          "artist": "KT Tunstall"
+        }
+      ]
+    },
+    {
+      "id": "favorites-2026",
+      "title": "2026 Faves",
+      "description": "Favorite tracks from this year.",
+      "spotifyUrl": "https://open.spotify.com/playlist/6TrN3bqmFLICzL3Wo667Z5",
+      "appleMusicUrl": "",
+      "youtubeMusicUrl": "",
+      "universalUrl": "https://www.tunemymusic.com/transfer/spotify-to-apple-music",
+      "tracks": [
+        {
+          "title": "Stick Season",
+          "artist": "Noah Kahan"
+        },
+        {
+          "title": "Lose Your Soul",
+          "artist": "Dead Man's Bones"
+        },
+        {
+          "title": "Jungle",
+          "artist": "Tash Sultana"
+        },
+        {
+          "title": "Sera",
+          "artist": "Bill Laurance"
+        },
+        {
+          "title": "mangetout",
+          "artist": "Wet Leg"
+        },
+        {
+          "title": "Tezeta (Nostalgia)",
+          "artist": "Mulatu Astatke"
+        },
+        {
+          "title": "Wildfires",
+          "artist": "SAULT"
+        },
+        {
+          "title": "I Am You",
+          "artist": "Nightmares On Wax, Mozez"
+        },
+        {
+          "title": "Help I'm Alive",
+          "artist": "Metric"
+        },
+        {
+          "title": "Not In Surrender",
+          "artist": "Obongjayar"
+        },
+        {
+          "title": "I Love It (feat. Charli XCX)",
+          "artist": "Icona Pop, Charli xcx"
+        },
+        {
+          "title": "Leyndarm\u00e1l",
+          "artist": "\u00c1sgeir"
+        },
+        {
+          "title": "Rafiki - Original Mix",
+          "artist": "Zap Mama"
+        },
+        {
+          "title": "Ai Du - with Ry Cooder",
+          "artist": "Ali Farka Tour\u00e9, Ry Cooder"
+        },
+        {
+          "title": "I Am",
+          "artist": "Robert Glasper"
+        },
+        {
+          "title": "Billions of Eyes",
+          "artist": "Lady Lamb"
+        },
+        {
+          "title": "Doses & Mimosas",
+          "artist": "Cherub"
+        },
+        {
+          "title": "El Desierto",
+          "artist": "Hermanos Guti\u00e9rrez"
+        },
+        {
+          "title": "Deadly Valentine",
+          "artist": "Charlotte Gainsbourg"
+        },
+        {
+          "title": "the fruits",
+          "artist": "Paris Paloma"
+        },
+        {
+          "title": "Astral Plane",
+          "artist": "Valerie June"
+        },
+        {
+          "title": "How it Feels",
+          "artist": "Cold Specks"
+        },
+        {
+          "title": "Vampire Empire",
+          "artist": "Big Thief"
+        },
+        {
+          "title": "Cherry Picking",
+          "artist": "Girlpool"
+        },
+        {
+          "title": "Beach House",
+          "artist": "LEISURE"
+        },
+        {
+          "title": "Back On 74",
+          "artist": "Jungle"
+        },
+        {
+          "title": "Everything Goes",
+          "artist": "Poolside"
+        },
+        {
+          "title": "When the Night Feels My Song",
+          "artist": "Bedouin Soundclash"
+        },
+        {
+          "title": "I Really Need Love",
+          "artist": "The Bees"
+        },
+        {
+          "title": "Just Can't Wait",
+          "artist": "Kokoroko"
+        },
+        {
+          "title": "Drivin' on 9",
+          "artist": "The Breeders"
+        },
+        {
+          "title": "Time to Pretend",
+          "artist": "MGMT"
+        },
+        {
+          "title": "Excelsior Lady",
+          "artist": "The Donkeys"
+        },
+        {
+          "title": "Come Home (feat. Andr\u00e9 3000)",
+          "artist": "Anderson .Paak, Andr\u00e9 3000"
+        },
+        {
+          "title": "Bless the Telephone",
+          "artist": "Labi Siffre"
+        },
+        {
+          "title": "Joanne",
+          "artist": "Lady Gaga"
+        },
+        {
+          "title": "Mother",
+          "artist": "Florence + The Machine"
+        },
+        {
+          "title": "Pink Skies (feat. Watchhouse)",
+          "artist": "Zach Bryan, Watchhouse"
+        },
+        {
+          "title": "Lullaby",
+          "artist": "The Chicks"
+        },
+        {
+          "title": "Anna",
+          "artist": "Pink Martini"
+        },
+        {
+          "title": "Everlasting Light",
+          "artist": "The Black Keys"
+        },
+        {
+          "title": "Put It Off",
+          "artist": "The Tragically Hip"
+        },
+        {
+          "title": "Under The Table",
+          "artist": "Fiona Apple"
+        },
+        {
+          "title": "Outro",
+          "artist": "M83"
+        },
+        {
+          "title": "Down",
+          "artist": "Marian Hill"
+        }
+      ]
+    }
+  ],
+  "grandmaHelen": {
+    "eyebrow": "1980 Reel-to-Reel Recordings",
+    "title": "The Voice of Grandma Helen",
+    "subtitle": "Three songs at the piano and nine stories from your reel-to-reel tape.",
+    "highlightsZip": "assets/downloads/Grandma-Helen-Audio-Highlights.zip",
+    "photos": [
+      {
+        "id": "01-helen-and-baby-bob",
+        "title": "Helen, Grandpa & baby Bob",
+        "caption": "Helen, Grandpa & baby Bob",
+        "alt": "Helen, Grandpa & baby Bob",
+        "thumb": "assets/helen/thumbs/01-helen-and-baby-bob.jpg",
+        "web": "assets/helen/web/01-helen-and-baby-bob.jpg",
+        "full": "assets/helen/full/01-helen-and-baby-bob.jpg",
+        "downloadFilename": "Grandma-Helen-01-helen-and-baby-bob.jpg"
+      },
+      {
+        "id": "02-family-sunshine",
+        "title": "With toddler Bob",
+        "caption": "With toddler Bob",
+        "alt": "With toddler Bob",
+        "thumb": "assets/helen/thumbs/02-family-sunshine.jpg",
+        "web": "assets/helen/web/02-family-sunshine.jpg",
+        "full": "assets/helen/full/02-family-sunshine.jpg",
+        "downloadFilename": "Grandma-Helen-02-family-sunshine.jpg"
+      },
+      {
+        "id": "03-studio-portrait",
+        "title": "Grandma Helen & Grandpa",
+        "caption": "Grandma Helen & Grandpa",
+        "alt": "Grandma Helen & Grandpa",
+        "thumb": "assets/helen/thumbs/03-studio-portrait.jpg",
+        "web": "assets/helen/web/03-studio-portrait.jpg",
+        "full": "assets/helen/full/03-studio-portrait.jpg",
+        "downloadFilename": "Grandma-Helen-03-studio-portrait.jpg"
+      },
+      {
+        "id": "04-by-the-sunflowers",
+        "title": "By the sunflowers",
+        "caption": "By the sunflowers",
+        "alt": "By the sunflowers",
+        "thumb": "assets/helen/thumbs/04-by-the-sunflowers.jpg",
+        "web": "assets/helen/web/04-by-the-sunflowers.jpg",
+        "full": "assets/helen/full/04-by-the-sunflowers.jpg",
+        "downloadFilename": "Grandma-Helen-04-by-the-sunflowers.jpg"
+      },
+      {
+        "id": "05-with-bob",
+        "title": "With Bob & family",
+        "caption": "With Bob & family",
+        "alt": "With Bob & family",
+        "thumb": "assets/helen/thumbs/05-with-bob.jpg",
+        "web": "assets/helen/web/05-with-bob.jpg",
+        "full": "assets/helen/full/05-with-bob.jpg",
+        "downloadFilename": "Grandma-Helen-05-with-bob.jpg"
+      },
+      {
+        "id": "06-pearls-portrait",
+        "title": "Grandma Helen",
+        "caption": "Grandma Helen",
+        "alt": "Grandma Helen",
+        "thumb": "assets/helen/thumbs/06-pearls-portrait.jpg",
+        "web": "assets/helen/web/06-pearls-portrait.jpg",
+        "full": "assets/helen/full/06-pearls-portrait.jpg",
+        "downloadFilename": "Grandma-Helen-06-pearls-portrait.jpg"
+      },
+      {
+        "id": "07-christmas-tree",
+        "title": "Christmas by the tree",
+        "caption": "Christmas by the tree",
+        "alt": "Christmas by the tree",
+        "thumb": "assets/helen/thumbs/07-christmas-tree.jpg",
+        "web": "assets/helen/web/07-christmas-tree.jpg",
+        "full": "assets/helen/full/07-christmas-tree.jpg",
+        "downloadFilename": "Grandma-Helen-07-christmas-tree.jpg"
+      },
+      {
+        "id": "08-newest-generation",
+        "title": "With the newest arrival",
+        "caption": "With the newest arrival",
+        "alt": "With the newest arrival",
+        "thumb": "assets/helen/thumbs/08-newest-generation.jpg",
+        "web": "assets/helen/web/08-newest-generation.jpg",
+        "full": "assets/helen/full/08-newest-generation.jpg",
+        "downloadFilename": "Grandma-Helen-08-newest-generation.jpg"
+      }
+    ],
+    "fullSession": {
+      "id": "full-session",
+      "title": "The Complete 1980 Recording",
+      "category": "Full Tape",
+      "duration": "47:17",
+      "sizeLabel": "43 MB",
+      "audioUrl": "assets/audio/grandma-helen-full-session.mp3",
+      "downloadFilename": "Grandma-Helen-Full-Session.mp3",
+      "description": "The full 47-minute tape of Grandma Helen and Bob talking, laughing, and playing piano, with the kids in the background.",
+      "art": "assets/helen/art/full-session.jpg",
+      "artThumb": "assets/helen/art/full-session-thumb.jpg"
+    },
+    "tracks": [
+      {
+        "id": "among-my-souvenirs",
+        "title": "Among My Souvenirs",
+        "category": "At the Piano",
+        "duration": "1:31",
+        "audioUrl": "assets/audio/among-my-souvenirs.mp3",
+        "downloadFilename": "01-Among-My-Souvenirs.mp3",
+        "description": "Grandma Helen playing piano and singing. \u201cIsn\u2019t that beautiful though? It really is a beautiful song.\u201d",
+        "art": "assets/helen/art/among-my-souvenirs.jpg",
+        "artThumb": "assets/helen/art/among-my-souvenirs-thumb.jpg"
+      },
+      {
+        "id": "let-me-call-you-sweetheart",
+        "title": "Let Me Call You Sweetheart",
+        "category": "At the Piano",
+        "duration": "0:43",
+        "audioUrl": "assets/audio/let-me-call-you-sweetheart.mp3",
+        "downloadFilename": "02-Let-Me-Call-You-Sweetheart.mp3",
+        "description": "\u201cOh, this one\u2019s pretty.\u201d Grandma Helen at the piano with Bob singing along.",
+        "art": "assets/helen/art/let-me-call-you-sweetheart.jpg",
+        "artThumb": "assets/helen/art/let-me-call-you-sweetheart-thumb.jpg"
+      },
+      {
+        "id": "sweet-hawaii",
+        "title": "Sweet Hawaii (Piano)",
+        "category": "At the Piano",
+        "duration": "0:31",
+        "audioUrl": "assets/audio/sweet-hawaii.mp3",
+        "downloadFilename": "03-Sweet-Hawaii-Piano.mp3",
+        "description": "Grandma Helen playing a Hawaiian melody solo on the piano.",
+        "art": "assets/helen/art/among-my-souvenirs.jpg",
+        "artThumb": "assets/helen/art/among-my-souvenirs-thumb.jpg"
+      },
+      {
+        "id": "youre-nuts-kid",
+        "title": "\u201cYou\u2019re Nuts, Kid\u201d (Making the Tape)",
+        "category": "Stories & Banter",
+        "duration": "0:42",
+        "audioUrl": "assets/audio/youre-nuts-kid.mp3",
+        "downloadFilename": "04-Youre-Nuts-Kid.mp3",
+        "description": "\u201cYou\u2019re not taping my awful piano music!\u201d Bob talks her into sitting down at the keys anyway.",
+        "art": "assets/helen/art/full-session.jpg",
+        "artThumb": "assets/helen/art/full-session-thumb.jpg"
+      },
+      {
+        "id": "up-to-monte-rio",
+        "title": "Pearl Harbor, San Francisco & Monte Rio",
+        "category": "Stories & Banter",
+        "duration": "6:54",
+        "audioUrl": "assets/audio/up-to-monte-rio.mp3",
+        "downloadFilename": "05-Pearl-Harbor-San-Francisco-Monte-Rio.mp3",
+        "description": "Hearing the Pearl Harbor news while feeding baby Bob, waitressing at the piers, singing lessons on Pine Street, late-night meatballs at New Joe\u2019s, the 1939 World\u2019s Fair, and Monte Rio.",
+        "art": "assets/helen/art/singing-in-frisco.jpg",
+        "artThumb": "assets/helen/art/singing-in-frisco-thumb.jpg"
+      },
+      {
+        "id": "northern-california-circuit",
+        "title": "Singing the Northern California Circuit",
+        "category": "Stories & Banter",
+        "duration": "0:45",
+        "audioUrl": "assets/audio/northern-california-circuit.mp3",
+        "downloadFilename": "06-Singing-The-Northern-California-Circuit.mp3",
+        "description": "Singing in Marysville, Oroville, Chico, Redding, Red Bluff, and Dunsmuir with a \u201cpretend countess\u201d running the tour.",
+        "art": "assets/helen/art/singing-in-frisco.jpg",
+        "artThumb": "assets/helen/art/singing-in-frisco-thumb.jpg"
+      },
+      {
+        "id": "singing-in-frisco",
+        "title": "Singing in San Francisco & Harry Owens",
+        "category": "Stories & Banter",
+        "duration": "2:47",
+        "audioUrl": "assets/audio/singing-in-frisco.mp3",
+        "downloadFilename": "07-Singing-In-San-Francisco-Harry-Owens.mp3",
+        "description": "Singing \u201cSweet Leilani\u201d onstage with Harry Owens\u2019 orchestra, headlining the States Restaurant on Market Street, walking home at 2 AM, and the Columbus Hotel.",
+        "art": "assets/helen/art/singing-in-frisco.jpg",
+        "artThumb": "assets/helen/art/singing-in-frisco-thumb.jpg"
+      },
+      {
+        "id": "up-to-the-russian-river",
+        "title": "Up to the Russian River & 1945 Mexico Trip",
+        "category": "Stories & Banter",
+        "duration": "4:22",
+        "audioUrl": "assets/audio/up-to-the-russian-river.mp3",
+        "downloadFilename": "08-Up-To-The-Russian-River-1945-Mexico.mp3",
+        "description": "Remembering the baby she lost, WWII gas rationing, running the Pink Elephant selling nickel hamburgers, driving to Mexico in 1945, and saving two toy soldiers and a horse for Bob.",
+        "art": "assets/helen/art/up-to-the-russian-river.jpg",
+        "artThumb": "assets/helen/art/up-to-the-russian-river-thumb.jpg"
+      },
+      {
+        "id": "fernando-lamas",
+        "title": "Fernando Lamas in Palm Springs",
+        "category": "Stories & Banter",
+        "duration": "0:31",
+        "audioUrl": "assets/audio/fernando-lamas-palm-springs.mp3",
+        "downloadFilename": "09-Fernando-Lamas-In-Palm-Springs.mp3",
+        "description": "Fernando Lamas walks into the Palm Springs gift shop. \u201cHi, blondie!\u201d",
+        "art": "assets/helen/art/fernando-lamas.jpg",
+        "artThumb": "assets/helen/art/fernando-lamas-thumb.jpg"
+      },
+      {
+        "id": "all-men-love-to-be-babied",
+        "title": "\u201cAll Men Love to Be Babied\u201d",
+        "category": "Stories & Banter",
+        "duration": "0:44",
+        "audioUrl": "assets/audio/all-men-love-to-be-babied.mp3",
+        "downloadFilename": "10-All-Men-Love-To-Be-Babied.mp3",
+        "description": "Grandma Helen\u2019s take on men and mothers: \u201cBy God, I oughta know, I\u2019ve had enough of \u2019em!\u201d",
+        "art": "assets/helen/art/all-men-love-to-be-babied.jpg",
+        "artThumb": "assets/helen/art/all-men-love-to-be-babied-thumb.jpg"
+      },
+      {
+        "id": "he-was-an-angel",
+        "title": "\u201cHe Was an Angel\u201d",
+        "category": "Stories & Banter",
+        "duration": "0:11",
+        "audioUrl": "assets/audio/he-was-an-angel.mp3",
+        "downloadFilename": "11-He-Was-An-Angel.mp3",
+        "description": "Remembering Bob\u2019s father: \u201cWhen I got a good man, oh boy!\u201d",
+        "art": "assets/helen/art/he-was-an-angel.jpg",
+        "artThumb": "assets/helen/art/he-was-an-angel-thumb.jpg"
+      },
+      {
+        "id": "put-the-powder-on",
+        "title": "\u201cPut the Powder On & Fix Up\u201d",
+        "category": "Stories & Banter",
+        "duration": "0:10",
+        "audioUrl": "assets/audio/put-the-powder-on.mp3",
+        "downloadFilename": "12-Put-The-Powder-On.mp3",
+        "description": "\u201cYou should see my face! Now I\u2019m going in here to wash and clean up, put the powder on, and fix up!\u201d",
+        "art": "assets/helen/art/put-the-powder-on.jpg",
+        "artThumb": "assets/helen/art/put-the-powder-on-thumb.jpg"
+      }
+    ],
+    "tribute": {
+      "enabled": true,
+      "eyebrow": "August 2004",
+      "title": "Remembering Grandma Helen",
+      "epigraph": "\u201cLump of Sugar\u201d \u00b7 \u201cExcuse me for living\u201d",
+      "paragraphs": [
+        "I remember so much about you. You took each of us on a trip. Avel to Washington, D.C. Xochil to San Antonio. And me, I had the choice of Disneyland or New York. Thank goodness at 12 years old and you 84 I chose Disneyland because I am not sure the two of us would have survived New York City. I remember so well going to Disneyland and how excited I was to get our pass for the day as we entered the main gate of that magical place. We passed by another older woman and her granddaughter who was nice enough to tell us that they had wheelchairs that you could rent for a day for a dollar. So for the rest of the day I would park you in the wheelchair somewhere shady while I stood in line and waited for each ride. As the day progressed I met more kids and somewhere along the way I forgot about you. When I came back for you, you were on the train tracks. I remember the sun was going down and I could hear a train coming and I couldn\u2019t get you over the tracks. You weren\u2019t making things easy for me either. I think you were a bit peeved at being left alone so long. I finally gave a good push and got you over the track, but not without giving myself a good scrape that I actually had to get fixed up at the First Aid place there. On the way home on the plane I remember as we entered near Albuquerque there being a thunderhead and severe lightning. The little girl next to us was so excited about all of the lightning and the big black cloud and I remember being so scared. You weren\u2019t. You were and will always be one of the most amazing people I have ever met. You loved hard. All of us. You never gave up on dad even though he could be hard headed and you didn\u2019t have a whole lot, but you always were very giving to all of us.",
+        "I remember making forts with all of your cool knick knacks and knit blankets at your place in Santa Fe. You\u2019d make PB&J sandwiches and tomato soup and then we were off to the pool for a dip, and if it was Thursday we would go to Bingo. After that we would go back to your place and watch your soaps. And you would fill me in on all of the history of the characters during commercials. Of course I wasn\u2019t able to interrupt during the show. That was a no no. Those afternoons will always be a memorable part of my growing up. You weren\u2019t the typical grandma who knits blankets & sweaters or baked cookies. You were a woman with a saucy past and a lot to say. Never a dull moment with you, Grandma. I look forward to being able to hang with you again. I will miss having you here but I know it was time for you to go. Your spirit will be missed dearly by all those that were lucky enough to know you. I feel so blessed that you were MY grandma. I hope to see you again. I am so happy you were able to meet my soulmate and my first born son. I love you more than words can say."
+      ],
+      "signoff": "\u2014 Amparo"
+    },
+    "podcastFeedUrl": "https://jw-uxpnw.github.io/squaglia-holiday-2026/podcast.xml",
+    "pullQuote": {
+      "text": "A woman with a saucy past and a lot to say.",
+      "attribution": "Amparo"
+    }
+  }
+}
