@@ -224,12 +224,12 @@ def render_card(card, url, jesse_uri, amparo_uri, pdf_path, html_path, png_path)
     }}
     .qr-url {{
       display: inline-block;
-      font-size: 9pt;
+      font-size: 8.4pt;
       font-weight: 700;
       color: #133837;
       white-space: nowrap;
       background: #fbf7f0;
-      padding: 5pt 12pt;
+      padding: 5pt 11pt;
       border-radius: 999px;
       border: 1pt solid rgba(19, 56, 55, 0.3);
     }}
@@ -344,10 +344,11 @@ def main():
             variants = json.load(f)
         for v in variants:
             cid = v["id"]
+            card_url = v.get("url", "").strip() or url
             pdf_path = os.path.abspath(os.path.join("print", v["filename"]))
             html_path = os.path.abspath(os.path.join("print", f"{cid}.html"))
             png_path = os.path.abspath(os.path.join("work", f"card_{cid}_preview.png"))
-            render_card(v, url, jesse_uri, amparo_uri, pdf_path, html_path, png_path)
+            render_card(v, card_url, jesse_uri, amparo_uri, pdf_path, html_path, png_path)
     else:
         hero = content["hero"]
         card = {
