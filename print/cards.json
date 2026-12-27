@@ -16,19 +16,35 @@
     "ps": ""
   },
   {
-    "id": "dad-frances-avel",
-    "filename": "Squaglia-Holiday-Card-2026-Dad-Frances-Avel.pdf",
+    "id": "mom-and-dad",
+    "filename": "Squaglia-Holiday-Card-2026-Mom-and-Dad.pdf",
     "url": "https://jw-uxpnw.github.io/squaglia-holiday-2026/#pizza",
     "kicker": "Christmas 2026 · Squaglia Family",
     "headline": "Merry Christmas\nFrom Our Home to Yours",
     "subline": "With love from Jesse & Amparo",
-    "greeting": "Merry Christmas, Mom, Avel (and Dad 😊)!",
+    "greeting": "Merry Christmas, Mom & Dad!",
     "paragraphs": [
-      "We put together a cast-iron pizza kit for the three of you, complete with Jesse’s video walkthrough, recipes, and a couple of playlists we’ve been loving this year. The kit makes three pizzas, which we figured was too much for any combination of you, so we thought the three of you could enjoy them together.",
+      "We put together a cast-iron pizza kit for the two of you, complete with Jesse’s video walkthrough, recipes, and a couple of playlists we’ve been loving this year.",
       "Scan the code below to jump right to the pizza video and recipes. There’s also a special bonus on the page if you scroll up.",
-      "Wishing you all a warm, wonderful Christmas and a happy New Year!"
+      "Wishing you both a warm, wonderful Christmas and a happy New Year!"
     ],
-    "signoff": "Love you all,\nAmparo & Jesse",
+    "signoff": "Love you both,\nAmparo & Jesse",
+    "ps": ""
+  },
+  {
+    "id": "avel-and-catherine",
+    "filename": "Squaglia-Holiday-Card-2026-Avel-and-Catherine.pdf",
+    "url": "https://jw-uxpnw.github.io/squaglia-holiday-2026/#pizza",
+    "kicker": "Christmas 2026 · Squaglia Family",
+    "headline": "Merry Christmas\nFrom Our Home to Yours",
+    "subline": "With love from Jesse & Amparo",
+    "greeting": "Merry Christmas, Avel & Catherine!",
+    "paragraphs": [
+      "We wanted to give you something fun from our home to yours this year. Here is a pizza kit with everything you need to make Jesse’s cast-iron pizza at home, along with his video walkthrough, recipes, and a couple of playlists we’ve been loving.",
+      "Scan the code below to jump right to the pizza video and recipes. There’s also a special bonus on the page if you scroll up.",
+      "We hope you have a blast making pizza together. Wishing you both a wonderful Christmas and a happy New Year!"
+    ],
+    "signoff": "Love you both,\nAmparo & Jesse",
     "ps": ""
   }
 ]
